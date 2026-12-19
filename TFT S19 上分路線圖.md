@@ -93,6 +93,10 @@
 - 上 **斯米奇**，提高陣容上限。
 - 或上 **婕莉**，依場上配置開出 **4 或 5 迅捷先鋒**。
 
+**5 迅捷先鋒｜陣容與站位**
+
+![爵士凱爾搭配婕莉的 5 迅捷先鋒站位與裝備參考（TFT Academy）](assets/jazz-kayle-5-swiftstrikers.webp)
+
 <details>
 <summary>展開新增陣容的填空表</summary>
 
